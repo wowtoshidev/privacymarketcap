@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/update-prices",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/backfill-historical",
+      "schedule": "0 2 * * *"
+    }
+  ]
+}
